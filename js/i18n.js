@@ -3,6 +3,7 @@
 (function () {
   var KEY = "dd-lang";
   var AR = {
+    "The Collection": "المجموعة", "Posters worth stealing": "ملصقات تستحق الاقتناء", "Our club, in print. Drag through the latest drops, tap one to see it full size.": "نادينا مطبوعًا. اسحب لتصفح أحدث الإصدارات، واضغط على أي ملصق لعرضه بالحجم الكامل.", "All": "الكل", "Dinky": "دينكي", "Maison": "ميزون", "The club mascot": "تميمة النادي", "Meet Dinky.": "تعرّف على دينكي.", "Meet": "تعرّف على", "Dinky.": "دينكي.", "Class: club ball": "الفئة: كرة النادي", "Skill: bouncing": "المهارة: الارتداد", "Fear: the banger": "يخاف من: الضارب القوي", "Founding 48": "المؤسسون الـ48", "Doha · opening soon": "الدوحة · الافتتاح قريبًا", "Every level welcome": "كل المستويات مرحب بها", "Paddle tap, always": "لمسة المضرب دائمًا", 
     // ---------- navigation & shared ----------
     "First Serve": "الإرسال الأول", "Live courts": "الملاعب الآن", "Club Card": "بطاقة النادي", "Invitational": "البطولة", "Shop": "المتجر", "DUPR": "DUPR",
     "Menu": "القائمة", "Close": "إغلاق", "Join the queue": "انضم إلى الطابور", "The First Serve": "الإرسال الأول", "How a night runs": "كيف تسير الأمسية",
