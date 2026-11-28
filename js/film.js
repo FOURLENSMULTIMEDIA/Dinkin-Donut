@@ -44,7 +44,7 @@
       $("fName").textContent = "Made for you.";
       later(function () { f.style.transform = "perspective(900px) rotateY(90deg)"; }, 1200);
       later(function () {
-        var name = "ANGEL", n = 0, num = 0;
+        var name = "LINA", n = 0, num = 0;
         f.innerHTML = Mockup.tee({ way: "midnight", side: "back", name: "", num: "" });
         f.style.transform = "perspective(900px) rotateY(0)";
         var iv = setInterval(function () {
@@ -57,7 +57,7 @@
       }, 1700);
     }
     if (i === 3) {
-      var row = [["glaze", "DREW", "10", "Brass", "Home"], ["midnight", "ANGEL", "23", "Midnight", "Tournament"], ["court", "ARAYKOH", "4", "Court", "Away"]];
+      var row = [["glaze", "OMAR", "10", "Brass", "Home"], ["midnight", "LINA", "23", "Midnight", "Tournament"], ["court", "ARAYKOH", "4", "Court", "Away"]];
       $("fRow").innerHTML = row.map(function (r) { return "<div>" + Mockup.tee({ way: r[0], side: "back", name: r[1], num: r[2] }) + "<small>" + r[4] + "</small><b>" + r[3] + "</b></div>"; }).join("");
     }
     if (i === 5) $("fSeven").innerHTML = [["varsity", "glaze"], ["blur", "cream"], ["wave", "blush"], ["splash", "court"]].map(function (d) { return Mockup.tee({ design: d[0], way: d[1], side: "front" }); }).join("");
@@ -65,7 +65,7 @@
     if (i === 7) { var nm = "ARAYKOH", f1 = $("fOne"), tg = $("fOneTag");
       var p1 = function (n) { var svg = Mockup.tee({ way: "cream", side: "back", name: n, num: n ? "8" : "" }); f1.innerHTML = svg; var m = svg.match(/DD-[0-9A-F]{4}/); tg.textContent = "1 of 1 · " + (m ? m[0] : "DD-····"); };
       p1(""); for (var c = 1; c <= nm.length; c++) (function (k) { later(function () { p1(nm.slice(0, k)); }, 400 + k * 380); })(c); }
-    if (i === 4) $("fPolo").innerHTML = window.CourtSet ? CourtSet.render({ way: "navy", side: "front" }) + CourtSet.render({ way: "whites", side: "back", name: "ANGEL", print: "social" }) : "";
+    if (i === 4) $("fPolo").innerHTML = window.CourtSet ? CourtSet.render({ way: "navy", side: "front" }) + CourtSet.render({ way: "whites", side: "back", name: "LINA", print: "social" }) : "";
   }
 
   function tick(now) {
@@ -86,7 +86,7 @@
   function play() { if (playing) return; playing = true; $("play").hidden = true; t0 = performance.now() - elapsed; cur = -1; raf = requestAnimationFrame(tick); paint(); syncMusic(); }
   // Paused mid-shot: show the finished frame of that shot, never a half-turned or empty stage.
   function settle(i) {
-    if (i === 2) { var f = $("fJ"); f.style.transform = "none"; f.innerHTML = Mockup.tee({ way: "midnight", side: "back", name: "ANGEL", num: "7" }); $("fName").textContent = "Your name. Your number."; }
+    if (i === 2) { var f = $("fJ"); f.style.transform = "none"; f.innerHTML = Mockup.tee({ way: "midnight", side: "back", name: "LINA", num: "7" }); $("fName").textContent = "Your name. Your number."; }
     if (i === 0) $("t0").textContent = window.DDLang ? DDLang.t("Courts are lit.") : "Courts are lit.";
   }
   function pause() { playing = false; cancelAnimationFrame(raf); clear(); settle(cur); paint(); music.pause(); }
